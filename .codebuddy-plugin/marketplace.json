@@ -1,0 +1,13 @@
+{
+  "name": "yijing-xuanji-market",
+  "description": "易理玄机阁专家团市场 - 传统术数文化六维解读（事业/财运/姻缘/风水/处事/人相）",
+  "owner": { "name": "老莫", "url": "https://github.com/7mr80" },
+  "plugins": [
+    {
+      "name": "yijing-xuanji",
+      "source": "./plugins/yijing-xuanji",
+      "description": "易理玄机阁：周易事业、梅花姻缘、风水堪舆、推背处事、人相生肖、八字财运六维专家团",
+      "version": "1.0.1"
+    }
+  ]
+}
