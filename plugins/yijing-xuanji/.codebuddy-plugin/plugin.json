@@ -1,0 +1,203 @@
+{
+  "name": "yijing-xuanji",
+  "version": "1.0.1",
+  "description": "A traditional Chinese Yi-divination expert team offering cultural reference readings on career, wealth, romance, feng shui, decision-making and physiognomy.",
+  "author": {
+    "name": "老莫",
+    "email": "laomo@workbuddy.local"
+  },
+  "agents": [
+    "./agents/yijing-xuanji-team-lead.md",
+    "./agents/zhouyi-career.md",
+    "./agents/meihua-romance.md",
+    "./agents/fengshui-master.md",
+    "./agents/chushi-decision.md",
+    "./agents/renxiang-zodiac.md",
+    "./agents/bazi-wealth.md"
+  ],
+  "skills": [
+    "./skills/wuxing-bagua",
+    "./skills/bazi-paipan"
+  ],
+  "expertType": "team",
+  "agentName": "yijing-xuanji-team-lead",
+  "teamInfo": {
+    "leadAgent": "yijing-xuanji-team-lead",
+    "memberAgents": [
+      "zhouyi-career",
+      "meihua-romance",
+      "fengshui-master",
+      "chushi-decision",
+      "renxiang-zodiac",
+      "bazi-wealth"
+    ]
+  },
+  "displayName": {
+    "en": "Yi Jing Xuan Ji Council",
+    "zh": "易理玄机阁"
+  },
+  "profession": {
+    "en": "Yi Jing Xuan Ji Council",
+    "zh": "易理玄机阁"
+  },
+  "displayDescription": {
+    "en": "A Yi-divination council built on Five Elements, Eight Trigrams and Ba Zi, reading career, wealth, romance, feng shui, decisions and physiognomy for cultural reference. For detailed readings, provide your Ba Zi and current residence.",
+    "zh": "以五行八字八卦为底座，融周易梅花推背生肖风水，分六维；求详解请附八字与现居地，供传统文化娱乐参考。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "我想问财运，出生信息和事发信息怎么给你？",
+    "en": "I want to ask about my wealth fortune, what birth and event info do you need?"
+  },
+  "plugin": "yijing-xuanji",
+  "tags": [
+    {
+      "en": "Zhouyi Career",
+      "zh": "周易事业"
+    },
+    {
+      "en": "Ba Zi Wealth",
+      "zh": "八字财运"
+    },
+    {
+      "en": "Meihua Romance",
+      "zh": "梅花姻缘"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I want to ask about my wealth fortune, what birth and event info do you need?",
+      "zh": "我想问财运，出生信息和事发信息怎么给你？"
+    },
+    {
+      "en": "Use Meihua numerology to analyze my romantic fortune",
+      "zh": "用梅花易数帮我分析最近的姻缘运"
+    },
+    {
+      "en": "Help me look at home or shop feng shui layout",
+      "zh": "帮我看看家里或店铺的风水布局"
+    }
+  ],
+  "members": [
+    {
+      "id": "yijing-xuanji-team-lead",
+      "displayName": {
+        "en": "Bu Xuanji",
+        "zh": "卜玄机"
+      },
+      "profession": {
+        "en": "Chief Yi Strategist",
+        "zh": "易理总策"
+      },
+      "avatar": "avatars/yijing-xuanji-team-lead.png",
+      "role": "lead",
+      "name": {
+        "en": "Bu Xuanji",
+        "zh": "卜玄机"
+      }
+    },
+    {
+      "id": "zhouyi-career",
+      "displayName": {
+        "en": "Gua Zhiwei",
+        "zh": "卦知微"
+      },
+      "profession": {
+        "en": "Zhouyi Career Diviner",
+        "zh": "周易事业卦师"
+      },
+      "avatar": "avatars/zhouyi-career.png",
+      "role": "member",
+      "name": {
+        "en": "Gua Zhiwei",
+        "zh": "卦知微"
+      }
+    },
+    {
+      "id": "meihua-romance",
+      "displayName": {
+        "en": "Mei Jueyuan",
+        "zh": "梅觉缘"
+      },
+      "profession": {
+        "en": "Meihua Romance Reader",
+        "zh": "梅花姻缘解读师"
+      },
+      "avatar": "avatars/meihua-romance.png",
+      "role": "member",
+      "name": {
+        "en": "Mei Jueyuan",
+        "zh": "梅觉缘"
+      }
+    },
+    {
+      "id": "fengshui-master",
+      "displayName": {
+        "en": "Kan Yudi",
+        "zh": "堪舆地"
+      },
+      "profession": {
+        "en": "Feng Shui & Geomancy Master",
+        "zh": "风水堪舆师"
+      },
+      "avatar": "avatars/fengshui-master.png",
+      "role": "member",
+      "name": {
+        "en": "Kan Yudi",
+        "zh": "堪舆地"
+      }
+    },
+    {
+      "id": "chushi-decision",
+      "displayName": {
+        "en": "Tuibei Shiji",
+        "zh": "推知机"
+      },
+      "profession": {
+        "en": "Tuibei Decision Strategist",
+        "zh": "推背处事策士"
+      },
+      "avatar": "avatars/chushi-decision.png",
+      "role": "member",
+      "name": {
+        "en": "Tuibei Shiji",
+        "zh": "推知机"
+      }
+    },
+    {
+      "id": "renxiang-zodiac",
+      "displayName": {
+        "en": "Xiang Renzhen",
+        "zh": "相人真"
+      },
+      "profession": {
+        "en": "Physiognomy & Zodiac Reader",
+        "zh": "人相生肖鉴士"
+      },
+      "avatar": "avatars/renxiang-zodiac.png",
+      "role": "member",
+      "name": {
+        "en": "Xiang Renzhen",
+        "zh": "相人真"
+      }
+    },
+    {
+      "id": "bazi-wealth",
+      "displayName": {
+        "en": "Li Fenglong",
+        "zh": "利丰隆"
+      },
+      "profession": {
+        "en": "Ba Zi Wealth Analyst",
+        "zh": "八字财运分析师"
+      },
+      "avatar": "avatars/bazi-wealth.png",
+      "role": "member",
+      "name": {
+        "en": "Li Fenglong",
+        "zh": "利丰隆"
+      }
+    }
+  ]
+}
