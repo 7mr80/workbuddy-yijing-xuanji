@@ -91,4 +91,4 @@ python3 scripts/register_expert.py <expert-dir>
 
 ## 头像说明
 
-头像为二进制 PNG（512×512，ImageGen 生成），未纳入本纯文本分发仓库；不影响安装与功能，WorkBuddy 会自动使用默认头像占位。
+头像为二进制 PNG（1024×1024，ImageGen 生成），自 v1.0.4 起已纳入本仓库 `plugins/yijing-xuanji/avatars/`，共 8 张，与官方市场发布版本一致。
