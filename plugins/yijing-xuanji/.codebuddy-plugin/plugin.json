@@ -1,6 +1,6 @@
 {
   "name": "yijing-xuanji",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "A traditional Chinese Yi-divination expert team offering cultural reference readings on career, wealth, romance, feng shui, decision-making and physiognomy.",
   "author": {
     "name": "老莫",
@@ -17,7 +17,9 @@
   ],
   "skills": [
     "./skills/wuxing-bagua",
-    "./skills/bazi-paipan"
+    "./skills/bazi-paipan",
+    "./skills/daily-fortune",
+    "./skills/zodiac-match"
   ],
   "expertType": "team",
   "agentName": "yijing-xuanji-team-lead",
@@ -47,8 +49,8 @@
   "avatar": "avatars/team.png",
   "categoryId": "12-IndustryConsultant",
   "defaultInitPrompt": {
-    "zh": "我想问财运，出生信息和事发信息怎么给你？",
-    "en": "I want to ask about my wealth fortune, what birth and event info do you need?"
+    "zh": "帮我看看今天的运势签",
+    "en": "Show me today's fortune slip"
   },
   "plugin": "yijing-xuanji",
   "tags": [
@@ -67,16 +69,16 @@
   ],
   "quickPrompts": [
     {
+      "en": "Show me today's fortune slip",
+      "zh": "帮我看看今天的运势签"
+    },
+    {
+      "en": "Quick zodiac compatibility test: Rat and Dragon",
+      "zh": "测一下属鼠和属龙的生肖配对"
+    },
+    {
       "en": "I want to ask about my wealth fortune, what birth and event info do you need?",
       "zh": "我想问财运，出生信息和事发信息怎么给你？"
-    },
-    {
-      "en": "Use Meihua numerology to analyze my romantic fortune",
-      "zh": "用梅花易数帮我分析最近的姻缘运"
-    },
-    {
-      "en": "Help me look at home or shop feng shui layout",
-      "zh": "帮我看看家里或店铺的风水布局"
     }
   ],
   "members": [
